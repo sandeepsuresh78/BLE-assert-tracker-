@@ -8,7 +8,7 @@ consumption, compact PCB design, and reliable BLE communication.
 
 ## Hardware Design
 - Custom 2-layer PCB
-- BLE SoC: <mention exact chip>
+- BLE SoC: ESP32-C3-MINI1-H4
 - Power-efficient design for battery operation
 - Compact form factor suitable for asset tracking
 
